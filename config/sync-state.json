@@ -2,7 +2,7 @@
   "version": 1,
   "machines": {
     "yyp-home-pc": {
-      "lastSeen": "2026-11-19T09:49:10.568Z"
+      "lastSeen": "2026-12-03T07:31:28.981Z"
     },
     "NEU-20230908KJS": {
       "lastSeen": "2026-11-17T10:52:46.950Z"
@@ -42,8 +42,8 @@
       "machine": "yyp-home-pc"
     },
     "extensionChangelogVersions": {
-      "ts": 1794989356990,
-      "machine": "VM-0-13-ubuntu"
+      "ts": 1796283088959,
+      "machine": "yyp-home-pc"
     }
   },
   "packages": {
@@ -122,11 +122,15 @@
       "machine": "yyp-home-pc"
     },
     "config/pi/agent/models.json": {
-      "ts": 1794987301288,
+      "ts": 1796283088959,
       "machine": "yyp-home-pc"
     },
     "config/pi/agent/extensions/strata-video.ts": {
       "ts": 1794987301288,
+      "machine": "yyp-home-pc"
+    },
+    "config/pi/agent/extensions/agy-sanitize.ts": {
+      "ts": 1796283088959,
       "machine": "yyp-home-pc"
     }
   },
@@ -342,7 +346,8 @@
         "config/pi/agent/extensions/relays.json": 1792047273181,
         "config/pi/agent/models.json": 1792322058869,
         "config/pi/agent/extensions/image-budget.ts": 1792588807139,
-        "config/pi/agent/extensions/strata-video.ts": 1794987301288
+        "config/pi/agent/extensions/strata-video.ts": 1794987301288,
+        "config/pi/agent/extensions/agy-sanitize.ts": 1796283088959
       },
       "NEU-20230908KJS": {
         "config/pi/agent/keybindings.json": 1791942551608,
