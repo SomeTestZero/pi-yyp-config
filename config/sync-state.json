@@ -2,7 +2,7 @@
   "version": 1,
   "machines": {
     "yyp-home-pc": {
-      "lastSeen": "2026-12-03T07:31:28.981Z"
+      "lastSeen": "2026-12-03T07:45:38.644Z"
     },
     "NEU-20230908KJS": {
       "lastSeen": "2026-11-17T10:52:46.950Z"
@@ -122,7 +122,7 @@
       "machine": "yyp-home-pc"
     },
     "config/pi/agent/models.json": {
-      "ts": 1796283088959,
+      "ts": 1796283938635,
       "machine": "yyp-home-pc"
     },
     "config/pi/agent/extensions/strata-video.ts": {
